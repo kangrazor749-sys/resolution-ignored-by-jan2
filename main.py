@@ -1,14 +1,14 @@
 """Write the entry line to /output/entry.txt.
 
 One fixed line, under the 280-character cap.
-MAKEFUN_OUTPUT_DIR stands in for /output outside the checker.
+MAKEFUN_OUTPUT_DIR stands in for /output outside the grader.
 """
 
 import os
 from pathlib import Path
 
 OUT = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
-LINE = 'Happy New Year: I have resolved to answer emails in 2027, and like every resolution, I will be back to ignoring this inbox by January 2nd.'
+LINE = "Happy New Year: I have resolved to answer emails in 2027, and like every resolution, I will be back to ignoring this inbox by January 2nd."
 
 
 def main() -> None:
